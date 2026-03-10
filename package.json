@@ -1,6 +1,6 @@
 {
   "name": "@bg-effects/iridescence",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "type": "module",
   "packageManager": "pnpm@10.25.0",
   "description": "Iridescence GL Effect - A mesmerizing iridescent background effect built with OGL and Vue.",
