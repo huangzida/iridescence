@@ -1,13 +1,13 @@
 {
   "name": "@bg-effects/iridescence",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "packageManager": "pnpm@10.25.0",
-  "description": "Star Trails GL Effect - A high-performance star trails background effect built with OGL and Vue.",
+  "description": "Iridescence GL Effect - A mesmerizing iridescent background effect built with OGL and Vue.",
   "author": "huangzida",
   "license": "MIT",
   "keywords": [
-    "star-trails",
+    "iridescence",
     "webgl",
     "ogl",
     "vue",
