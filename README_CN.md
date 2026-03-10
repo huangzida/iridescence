@@ -4,6 +4,8 @@
 
 基于 WebGL 的迷幻虹彩背景特效，创造流动的色彩变换图案。
 
+[在线演示](https://huangzida.github.io/iridescence/)
+
 ---
 
 ### 特性

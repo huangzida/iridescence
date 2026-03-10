@@ -4,6 +4,8 @@
 
 A mesmerizing iridescent background effect that creates flowing, color-shifting patterns with WebGL.
 
+[Live Demo](https://huangzida.github.io/iridescence/)
+
 ---
 
 ### Features
