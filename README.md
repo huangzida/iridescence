@@ -1,65 +1,68 @@
-# @bg-effects/fireworks
+# @bg-effects/iridescence
 
 [English](./README.md) | [简体中文](./README_CN.md)
 
-A high-performance fireworks background effect built with OGL and Vue.
-
-[Live Demo](https://huangzida.github.io/fireworks/)
+A mesmerizing iridescent background effect that creates flowing, color-shifting patterns with WebGL.
 
 ---
 
 ### Features
 
-- 🚀 **High Performance**: Built with OGL (a lightweight WebGL library) for smooth rendering.
-- 🎨 **Highly Customizable**: Multiple shapes (heart, star, butterfly, etc.), launch modes, and color options.
-- 🛠️ **Debug Mode**: Built-in visual debug panel for real-time adjustments.
-- 📦 **Ready to Use**: Easy-to-use Vue component with simple configuration.
+- 🌈 **Dynamic Iridescence**: Real-time color-shifting patterns with adjustable intensity
+- ⚡ **Performance Optimized**: Efficient WebGL shaders for smooth 60fps animation
+- 🎛️ **Interactive Controls**: Real-time parameter adjustment via debug panel
+- 🌍 **Multi-language Support**: Built-in Chinese and English localization
+- 📦 **Easy Integration**: Simple Vue component with minimal configuration
 
 ### Installation
 
 ```bash
-pnpm add @bg-effects/fireworks ogl
+pnpm add @bg-effects/iridescence ogl
 ```
 
 > **Note**: `ogl` is a peer dependency and needs to be installed manually.
 
-### Usage
+### Quick Start
 
 ```vue
 <script setup>
-import { Fireworks } from '@bg-effects/fireworks'
+import { Iridescence } from '@bg-effects/iridescence'
 </script>
 
 <template>
-  <div style="width: 100vw; height: 100vh; background: #000;">
-    <Fireworks 
-      :firework-count="50"
-      shape="heart"
-      color-mode="multi"
+  <div style="width: 100vw; height: 100vh;">
+    <Iridescence 
+      color="#ffffff"
+      :speed="1.0"
+      :scale="1.0"
+      :iridescence="1.0"
+      :grain="0.05"
     />
   </div>
 </template>
 ```
 
-### Props
+### API Reference
+
+#### Props
 
 | Prop | Type | Default | Description |
 | :--- | :--- | :--- | :--- |
-| `firework-count` | `number` | `30` | Number of fireworks |
-| `speed` | `number` | `1.0` | Animation speed |
-| `size` | `number` | `2.0` | Particle size |
-| `shape` | `string` | `'normal'` | Firework shape (see below) |
-| `launch-mode` | `string` | `'random'` | Launch mode (see below) |
-| `color-mode` | `string` | `'multi'` | Color mode (`'single'` or `'multi'`) |
-| `color` | `string` | `'#ff0000'` | Color when color mode is `'single'` |
+| `color` | `string` | `'#ffffff'` | Base color for the effect (hex string) |
+| `speed` | `number` | `1.0` | Animation speed (0.1 - 5.0) |
+| `scale` | `number` | `1.0` | Pattern scale (0.5 - 3.0) |
+| `iridescence` | `number` | `1.0` | Iridescence intensity (0.0 - 2.0) |
+| `grain` | `number` | `0.05` | Noise grain amount (0.0 - 0.2) |
 | `debug` | `boolean` | `false` | Enable debug panel |
 | `lang` | `'zh-CN' \| 'en'` | `'zh-CN'` | UI language |
 
-#### Supported Shapes (`shape`)
-`normal`, `circular`, `heart`, `star`, `butterfly`, `spiral`, `ring`, `doubleRing`, `atom`, `trefoil`, `clover`, `cross`, `saturn`, `hexagram`, `astroid`, `gear`, `fermat`, `folium`, `random`
+#### Presets
 
-#### Launch Modes (`launchMode`)
-`random`, `burst`, `wave`, `tide`, `simultaneous`, `pendulum`
+The component includes several built-in presets:
+
+- **Default**: Balanced settings for general use
+- **Energetic**: High-speed, vibrant patterns
+- **Calm**: Slow, peaceful animations
 
 ### Local Development
 
@@ -67,8 +70,11 @@ import { Fireworks } from '@bg-effects/fireworks'
 # Install dependencies
 pnpm install
 
-# Start development server
-pnpm dev
+# Build the package
+pnpm build
+
+# Type checking
+pnpm typecheck
 ```
 
 ### License
